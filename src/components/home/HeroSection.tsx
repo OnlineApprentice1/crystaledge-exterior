@@ -9,7 +9,7 @@ export default function HeroSection() {
       className="section-spacious section-bg-deep frost-grain relative min-h-screen flex items-center justify-center overflow-hidden pt-20"
       style={{
         background:
-          "radial-gradient(ellipse at 50% 40%, oklch(55% 0.16 235 / 0.15) 0%, oklch(11% 0.01 235) 70%)",
+          "radial-gradient(ellipse at 50% 40%, color-mix(in oklch, var(--clr-primary) 15%, transparent) 0%, var(--clr-surface-1) 70%)",
       }}
     >
       {/* Floating translucent circles — desktop only */}
@@ -21,7 +21,7 @@ export default function HeroSection() {
             height: "360px",
             top: "10%",
             left: "8%",
-            background: "oklch(55% 0.16 235 / 0.07)",
+            background: "color-mix(in oklch, var(--clr-primary) 7%, transparent)",
             animation: "floatA 24s ease-in-out infinite",
           }}
         />
@@ -32,7 +32,7 @@ export default function HeroSection() {
             height: "220px",
             top: "60%",
             right: "10%",
-            background: "oklch(73% 0.13 185 / 0.06)",
+            background: "color-mix(in oklch, var(--clr-accent) 6%, transparent)",
             animation: "floatB 28s ease-in-out infinite",
           }}
         />
@@ -43,7 +43,7 @@ export default function HeroSection() {
             height: "480px",
             bottom: "-8%",
             left: "35%",
-            background: "oklch(55% 0.16 235 / 0.06)",
+            background: "color-mix(in oklch, var(--clr-primary) 6%, transparent)",
             animation: "floatC 32s ease-in-out infinite",
           }}
         />
@@ -54,7 +54,7 @@ export default function HeroSection() {
             height: "140px",
             top: "25%",
             right: "25%",
-            background: "oklch(73% 0.13 185 / 0.08)",
+            background: "color-mix(in oklch, var(--clr-accent) 8%, transparent)",
             animation: "floatD 22s ease-in-out infinite",
           }}
         />
@@ -65,7 +65,7 @@ export default function HeroSection() {
             height: "260px",
             top: "5%",
             right: "5%",
-            background: "oklch(55% 0.16 235 / 0.06)",
+            background: "color-mix(in oklch, var(--clr-primary) 6%, transparent)",
             animation: "floatA 30s ease-in-out infinite reverse",
           }}
         />

@@ -215,5 +215,5 @@
 
 .img-elevated {
   border-radius: 0.5rem;
-  box-shadow: 0 8px 30px oklch(0% 0 0 / 0.3);
+  box-shadow: 0 8px 30px color-mix(in oklch, black 30%, transparent);
 }
